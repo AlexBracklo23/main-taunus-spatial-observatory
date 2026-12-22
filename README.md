@@ -348,8 +348,6 @@ My work on this project includes:
 - Dashboard and map explorer implementation
 - Integration and deployment of the interactive web platform
 
-The project was developed with AI-assisted programming and research.
-
 The underlying 3D rendering engine is adapted from an existing open-source project, as acknowledged below.
 
 ---
