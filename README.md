@@ -19,7 +19,7 @@ The Main-Taunus Spatial Observatory brings these datasets together in a unified 
 
 The objective is to demonstrate how open data and modern spatial technologies can support evidence-based urban planning, infrastructure development, climate adaptation and regional decision-making.
 
-The project was developed as an independent, AI-assisted personal initiative.
+The project was developed as an independent initiative.
 
 ---
 
