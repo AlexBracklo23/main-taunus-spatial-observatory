@@ -1,6 +1,8 @@
 
 # Main-Taunus Spatial Observatory
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Explore_Platform-00897B?style=for-the-badge)](https://mtk-spatial-observatory.vercel.app/)
+
 **Geospatial Analytics | Digital Twins | Urban Intelligence | Smart Cities**
 
 An independent geospatial analytics platform and interactive 3D digital twin of the Main-Taunus district, located in the Frankfurt metropolitan region, Germany.
@@ -39,7 +41,7 @@ An interactive three-dimensional representation of the district, combining offic
 
 The digital twin enables users to explore the region from a district-wide perspective down to individual buildings and streets.
 
-**Live demonstration:** Public release pending final deployment and data-license review.
+**Live demonstration:** [Launch the Main-Taunus Spatial Observatory](https://mtk-spatial-observatory.vercel.app/)
 
 ---
 
@@ -406,3 +408,14 @@ This is an independent personal project.
 It is not affiliated with or endorsed by the Main-Taunus district, its municipalities, Living Boston or any data provider.
 
 The platform is intended for research, demonstration and exploratory analysis. It is not designed for navigation, emergency response, engineering certification or legally binding planning decisions.
+
+---
+
+## Technical Documentation
+
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Version 1.0 Methodology](docs/METHODOLOGY.md)
+- [Version 2.0 Digital Twin Methodology](docs/METHODOLOGY_V2.md)
+- [Version 1.0 Data Sources](docs/DATA_SOURCES_V1.md)
+- [Data Attribution and Licensing](docs/ATTRIBUTION.md)
+
