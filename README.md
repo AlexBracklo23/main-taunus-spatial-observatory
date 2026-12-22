@@ -384,18 +384,13 @@ The full development environment, raw geospatial data, generated deployment asse
 
 **Alexander Bracklo**
 
-MSc in Economics for Smart Cities and Climate Policy  
-École Polytechnique
-
 Areas of interest:
 
 - Smart Cities and Digital Twins
 - Geographic Information Systems
 - Spatial Data Science
 - Infrastructure and Urban Development
-- Machine Learning
 - Climate Policy
-- Digital Transformation
 
 ---
 
